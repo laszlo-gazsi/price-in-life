@@ -1,8 +1,11 @@
-# InTime · Price in Life
+# InTime
 
 Convert any price into time. InTime turns a purchase amount into hours, days, or months of work based on your income and optional monthly budget, so you can see the real time cost of every decision.
 
 ![InTime preview](public/cover.png)
+
+## Demo
+- Demo: https://intime.gazsi.net/
 
 ## What's inside
 - Time-to-earn calculator: choose income amount and cadence (hour, week, month, year) and see the work time required.

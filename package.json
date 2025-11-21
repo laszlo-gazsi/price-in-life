@@ -7,7 +7,9 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "deploy": "firebase deploy --only hosting:in-time",
+    "build:deploy": "npm run generate && npm run deploy"
   },
   "dependencies": {
     "@pinia/nuxt": "^0.11.3",
