@@ -1,0 +1,108 @@
+{
+  "language": {
+    "label": "Sprache",
+    "options": {
+      "en": "Englisch",
+      "ro": "Rumänisch",
+      "hu": "Ungarisch",
+      "de": "Deutsch"
+    }
+  },
+  "seo": {
+    "title": "InTime | Deine Zeit. Deine Währung.",
+    "description": "InTime wandelt Preise basierend auf deinem Einkommen und Budget in Stunden, Tage oder Monate Arbeit um, damit du Ausgaben selbstbewusst bewerten kannst.",
+    "keywords": "zeit-zum-verdienen rechner, preis in stunden, gehalt pro stunde, kosten von anschaffungen, budget tool, finanzielle entscheidungen, price in life, arbeitszeit rechner",
+    "author": "InTime",
+    "siteName": "InTime",
+    "imageAlt": "InTime-App-Vorschau, die die Preis-zu-Zeit-Umrechnung zeigt",
+    "ogType": "website",
+    "twitterCard": "summary_large_image"
+  },
+  "brand": {
+    "name": "InTime"
+  },
+  "header": {
+    "title": "InTime",
+    "tagline": "Deine Zeit. Deine Währung.",
+    "toggleLight": "Zum hellen Modus wechseln",
+    "toggleDark": "Zum dunklen Modus wechseln"
+  },
+  "input": {
+    "label": "Eingaben",
+    "heading": "Deine Zahlen",
+    "incomeLabel": "Einkommensbetrag",
+    "incomePlaceholder": "z.B. 5000",
+    "incomeHelp": "Gib dein Einkommen für die unten stehende Periode an.",
+    "periodLabel": "Zeitraum",
+    "periodOptions": {
+      "Hour": "Stunde",
+      "Week": "Woche",
+      "Month": "Monat",
+      "Year": "Jahr"
+    },
+    "periodPlurals": {
+      "Hour": "Stunden",
+      "Week": "Wochen",
+      "Month": "Monate",
+      "Year": "Jahre"
+    },
+    "quantityLabel": "Menge",
+    "quantityHelp": "Wie viele {period} sind das?",
+    "itemPriceLabel": "Artikelpreis",
+    "itemPricePlaceholder": "z.B. 2000",
+    "budgetLabel": "Durchschn. Monatsbudget (optional)",
+    "budgetPlaceholder": "z.B. 3000",
+    "budgetHelp": "Sieh, wie lange das deine monatlichen Ausgaben decken könnte."
+  },
+  "results": {
+    "label": "Ergebnisse",
+    "heading": "Zeit, die du aufgibst",
+    "timeToEarnLabel": "Zeit zum Verdienen",
+    "timeToEarnHint": "Basiert auf deinem Einkommen und Zeitraum.",
+    "timeToLiveOffLabel": "Zeit zum Davonleben",
+    "timeToLiveOffEmpty": "Budget hinzufügen, um zu sehen",
+    "timeToLiveOffHint": "Wie lange dieser Preis dein Monatsbudget finanzieren könnte.",
+    "saveCta": "Dieses Szenario speichern"
+  },
+  "modal": {
+    "title": "Benenne diese Berechnung",
+    "subtitle": "Speichere sie, um später zu vergleichen.",
+    "label": "Bezeichnung",
+    "placeholder": "z.B. Neuer Laptop, Bali-Reise",
+    "cancel": "Abbrechen",
+    "save": "Speichern"
+  },
+  "history": {
+    "label": "Verlauf",
+    "heading": "Gespeicherte Berechnungen",
+    "headers": {
+      "date": "Datum",
+      "item": "Artikel",
+      "price": "Preis",
+      "timeToEarn": "Zeit zum Verdienen",
+      "timeToLiveOff": "Zeit zum Davonleben",
+      "action": "Aktion"
+    },
+    "remove": "Berechnung löschen",
+    "empty": "Noch keine Berechnungen gespeichert - starte oben"
+  },
+  "time": {
+    "units": {
+      "year_one": "Jahr",
+      "year_other": "Jahre",
+      "month_one": "Monat",
+      "month_other": "Monate",
+      "day_one": "Tag",
+      "day_other": "Tage",
+      "hour_one": "Stunde",
+      "hour_other": "Stunden",
+      "minute_one": "Minute",
+      "minute_other": "Minuten"
+    },
+    "notAvailable": "k. A."
+  },
+  "footer": {
+    "copyright": "© {year}",
+    "by": "László Gazsi"
+  }
+}

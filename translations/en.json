@@ -1,0 +1,108 @@
+{
+  "language": {
+    "label": "Language",
+    "options": {
+      "en": "English",
+      "ro": "Română",
+      "hu": "Magyar",
+      "de": "Deutsch"
+    }
+  },
+  "seo": {
+    "title": "InTime | Your time. Your currency.",
+    "description": "InTime translates prices into hours, days, or months of work based on your income and budget so you can make confident spending decisions.",
+    "keywords": "time to earn calculator, price in hours, salary to hourly, cost of purchases, budgeting tool, financial decisions, price in life, work time calculator",
+    "author": "InTime",
+    "siteName": "InTime",
+    "imageAlt": "InTime app preview showing price-to-time conversion",
+    "ogType": "website",
+    "twitterCard": "summary_large_image"
+  },
+  "brand": {
+    "name": "InTime"
+  },
+  "header": {
+    "title": "InTime",
+    "tagline": "Your time. Your currency.",
+    "toggleLight": "Switch to Light Mode",
+    "toggleDark": "Switch to Dark Mode"
+  },
+  "input": {
+    "label": "Inputs",
+    "heading": "Your numbers",
+    "incomeLabel": "Income Amount",
+    "incomePlaceholder": "e.g. 5000",
+    "incomeHelp": "Tell us your income for the period below.",
+    "periodLabel": "Period",
+    "periodOptions": {
+      "Hour": "Hour",
+      "Week": "Week",
+      "Month": "Month",
+      "Year": "Year"
+    },
+    "periodPlurals": {
+      "Hour": "hours",
+      "Week": "weeks",
+      "Month": "months",
+      "Year": "years"
+    },
+    "quantityLabel": "Quantity",
+    "quantityHelp": "How many {period} is that?",
+    "itemPriceLabel": "Item Price",
+    "itemPricePlaceholder": "e.g. 2000",
+    "budgetLabel": "Avg. Monthly Budget (Optional)",
+    "budgetPlaceholder": "e.g. 3000",
+    "budgetHelp": "See how long this could fund your monthly spending."
+  },
+  "results": {
+    "label": "Results",
+    "heading": "Time you are giving up",
+    "timeToEarnLabel": "Time to Earn",
+    "timeToEarnHint": "Based on your income and selected period.",
+    "timeToLiveOffLabel": "Time to Live Off",
+    "timeToLiveOffEmpty": "Add budget to see",
+    "timeToLiveOffHint": "How long this price could fund your monthly budget.",
+    "saveCta": "Save this scenario"
+  },
+  "modal": {
+    "title": "Name this calculation",
+    "subtitle": "Save it so you can compare later.",
+    "label": "Label",
+    "placeholder": "e.g. New Laptop, Bali Trip",
+    "cancel": "Cancel",
+    "save": "Save"
+  },
+  "history": {
+    "label": "History",
+    "heading": "Saved calculations",
+    "headers": {
+      "date": "Date",
+      "item": "Item",
+      "price": "Price",
+      "timeToEarn": "Time to earn",
+      "timeToLiveOff": "Live off time",
+      "action": "Action"
+    },
+    "remove": "Remove Calculation",
+    "empty": "No calculations saved yet - start by creating one above"
+  },
+  "time": {
+    "units": {
+      "year_one": "Year",
+      "year_other": "Years",
+      "month_one": "Month",
+      "month_other": "Months",
+      "day_one": "Day",
+      "day_other": "Days",
+      "hour_one": "Hour",
+      "hour_other": "Hours",
+      "minute_one": "Minute",
+      "minute_other": "Minutes"
+    },
+    "notAvailable": "N/A"
+  },
+  "footer": {
+    "copyright": "\u00a9 {year}",
+    "by": "László Gazsi"
+  }
+}

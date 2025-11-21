@@ -1,0 +1,108 @@
+{
+  "language": {
+    "label": "Nyelv",
+    "options": {
+      "en": "Angol",
+      "ro": "Román",
+      "hu": "Magyar",
+      "de": "Német"
+    }
+  },
+  "seo": {
+    "title": "InTime | A te időd. A te valutád.",
+    "description": "Az InTime órákra, napokra vagy hónapokra fordítja az árakat a jövedelmed és a költségvetésed alapján, hogy magabiztosan dönthess a költéseidről.",
+    "keywords": "kereseti idő kalkulátor, ár órában, fizetés órabérre, vásárlások költsége, költségvetési eszköz, pénzügyi döntések, price in life, munkaidő kalkulátor",
+    "author": "InTime",
+    "siteName": "InTime",
+    "imageAlt": "InTime alkalmazás előnézet, amely megmutatja az ár-idő átváltást",
+    "ogType": "website",
+    "twitterCard": "summary_large_image"
+  },
+  "brand": {
+    "name": "InTime"
+  },
+  "header": {
+    "title": "InTime",
+    "tagline": "A te időd. A te valutád.",
+    "toggleLight": "Váltás világos módra",
+    "toggleDark": "Váltás sötét módra"
+  },
+  "input": {
+    "label": "Bevitelek",
+    "heading": "A te számaid",
+    "incomeLabel": "Bevétel összege",
+    "incomePlaceholder": "pl. 5000",
+    "incomeHelp": "Add meg a bevételed az alábbi időszakra.",
+    "periodLabel": "Időszak",
+    "periodOptions": {
+      "Hour": "Óra",
+      "Week": "Hét",
+      "Month": "Hónap",
+      "Year": "Év"
+    },
+    "periodPlurals": {
+      "Hour": "órák",
+      "Week": "hetek",
+      "Month": "hónapok",
+      "Year": "évek"
+    },
+    "quantityLabel": "Mennyiség",
+    "quantityHelp": "Hány {period} ez?",
+    "itemPriceLabel": "Termék ára",
+    "itemPricePlaceholder": "pl. 2000",
+    "budgetLabel": "Átlagos havi költségvetés (opcionális)",
+    "budgetPlaceholder": "pl. 3000",
+    "budgetHelp": "Nézd meg, meddig fedezné ez a havi kiadásaidat."
+  },
+  "results": {
+    "label": "Eredmények",
+    "heading": "Az idő, amiről lemondasz",
+    "timeToEarnLabel": "Megkeresési idő",
+    "timeToEarnHint": "A bevételed és a választott időszak alapján.",
+    "timeToLiveOffLabel": "Megélési idő",
+    "timeToLiveOffEmpty": "Adj meg költségvetést a megjelenítéshez",
+    "timeToLiveOffHint": "Meddig fedezné ez az összeg a havi költségvetésed.",
+    "saveCta": "Forgatókönyv mentése"
+  },
+  "modal": {
+    "title": "Nevezd el a számítást",
+    "subtitle": "Mentsd el, hogy később összehasonlíthasd.",
+    "label": "Címke",
+    "placeholder": "pl. Új laptop, Bali út",
+    "cancel": "Mégsem",
+    "save": "Mentés"
+  },
+  "history": {
+    "label": "Előzmények",
+    "heading": "Mentett számítások",
+    "headers": {
+      "date": "Dátum",
+      "item": "Tétel",
+      "price": "Ár",
+      "timeToEarn": "Megkeresési idő",
+      "timeToLiveOff": "Megélési idő",
+      "action": "Művelet"
+    },
+    "remove": "Számítás törlése",
+    "empty": "Még nincs mentett számítás - kezdd egy újjal felül"
+  },
+  "time": {
+    "units": {
+      "year_one": "Év",
+      "year_other": "Évek",
+      "month_one": "Hónap",
+      "month_other": "Hónapok",
+      "day_one": "Nap",
+      "day_other": "Napok",
+      "hour_one": "Óra",
+      "hour_other": "Órák",
+      "minute_one": "Perc",
+      "minute_other": "Percek"
+    },
+    "notAvailable": "N/A"
+  },
+  "footer": {
+    "copyright": "© {year}",
+    "by": "László Gazsi"
+  }
+}

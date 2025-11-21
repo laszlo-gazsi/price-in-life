@@ -1,0 +1,108 @@
+{
+  "language": {
+    "label": "Limba",
+    "options": {
+      "en": "Engleză",
+      "ro": "Română",
+      "hu": "Maghiară",
+      "de": "Germană"
+    }
+  },
+  "seo": {
+    "title": "InTime | Timpul tău. Moneda ta.",
+    "description": "InTime traduce prețurile în ore, zile sau luni de muncă pe baza venitului și a bugetului tău, ca să poți lua decizii de cheltuire încrezătoare.",
+    "keywords": "calculator timp de câștig, preț în ore, salariu convertit la oră, costul achizițiilor, instrument de bugetare, decizii financiare, price in life, calculator timp de muncă",
+    "author": "InTime",
+    "siteName": "InTime",
+    "imageAlt": "Previzualizare aplicație InTime care arată conversia preț-timp",
+    "ogType": "website",
+    "twitterCard": "summary_large_image"
+  },
+  "brand": {
+    "name": "InTime"
+  },
+  "header": {
+    "title": "InTime",
+    "tagline": "Timpul tău. Moneda ta.",
+    "toggleLight": "Comută pe modul luminos",
+    "toggleDark": "Comută pe modul întunecat"
+  },
+  "input": {
+    "label": "Date introduse",
+    "heading": "Datele tale",
+    "incomeLabel": "Suma venitului",
+    "incomePlaceholder": "ex. 5000",
+    "incomeHelp": "Spune-ne venitul pentru perioada de mai jos.",
+    "periodLabel": "Perioada",
+    "periodOptions": {
+      "Hour": "Oră",
+      "Week": "Săptămână",
+      "Month": "Lună",
+      "Year": "An"
+    },
+    "periodPlurals": {
+      "Hour": "ore",
+      "Week": "săptămâni",
+      "Month": "luni",
+      "Year": "ani"
+    },
+    "quantityLabel": "Cantitate",
+    "quantityHelp": "Câte {period} înseamnă asta?",
+    "itemPriceLabel": "Preț articol",
+    "itemPricePlaceholder": "ex. 2000",
+    "budgetLabel": "Buget lunar mediu (opțional)",
+    "budgetPlaceholder": "ex. 3000",
+    "budgetHelp": "Vezi cât timp ți-ar acoperi cheltuielile lunare."
+  },
+  "results": {
+    "label": "Rezultate",
+    "heading": "Timpul la care renunți",
+    "timeToEarnLabel": "Timp pentru a câștiga",
+    "timeToEarnHint": "Pe baza venitului și perioadei selectate.",
+    "timeToLiveOffLabel": "Timp pentru a trăi din el",
+    "timeToLiveOffEmpty": "Adaugă bugetul pentru a vedea",
+    "timeToLiveOffHint": "Cât timp ar putea acoperi acest preț bugetul tău lunar.",
+    "saveCta": "Salvează acest scenariu"
+  },
+  "modal": {
+    "title": "Denumește calculul",
+    "subtitle": "Salvează-l ca să îl poți compara mai târziu.",
+    "label": "Etichetă",
+    "placeholder": "ex. Laptop nou, Călătorie în Bali",
+    "cancel": "Anulează",
+    "save": "Salvează"
+  },
+  "history": {
+    "label": "Istoric",
+    "heading": "Calcule salvate",
+    "headers": {
+      "date": "Data",
+      "item": "Articol",
+      "price": "Preț",
+      "timeToEarn": "Timp pentru a câștiga",
+      "timeToLiveOff": "Timp pentru a trăi din el",
+      "action": "Acțiune"
+    },
+    "remove": "Șterge calculul",
+    "empty": "Niciun calcul salvat încă - începe prin a crea unul mai sus"
+  },
+  "time": {
+    "units": {
+      "year_one": "An",
+      "year_other": "Ani",
+      "month_one": "Lună",
+      "month_other": "Luni",
+      "day_one": "Zi",
+      "day_other": "Zile",
+      "hour_one": "Oră",
+      "hour_other": "Ore",
+      "minute_one": "Minut",
+      "minute_other": "Minute"
+    },
+    "notAvailable": "N/A"
+  },
+  "footer": {
+    "copyright": "© {year}",
+    "by": "László Gazsi"
+  }
+}
